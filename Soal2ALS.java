@@ -1,5 +1,5 @@
-// Kelas Soal2 menjadi wadah program utama sesuai nama file dan ketentuan soal
-public class Soal2 {
+// Kelas Soal2ALS menjadi wadah program utama sesuai nama file dan ketentuan soal
+public class Soal2ALS {
     
     // Method main menjadi titik masuk eksekusi program saat dijalankan oleh JVM
     public static void main(String[] args) {

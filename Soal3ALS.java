@@ -1,5 +1,5 @@
-// Kelas Soal3 menjadi wadah program utama agar sesuai dengan nama file dan ketentuan soal
-public class Soal3 {
+// Kelas Soal3ALS menjadi wadah program utama agar sesuai dengan nama file dan ketentuan soal
+public class Soal3ALS {
 
     // Method hitungBiaya dibuat terpisah agar aturan tarif parkir dapat dipakai ulang tanpa menyalin kode
     public static int hitungBiaya(int jam) {
@@ -16,12 +16,10 @@ public class Soal3 {
         if (biaya > 15000) {
             // Nilai biaya dipatok ke 15000 agar pelanggan tidak ditagih lebih dari batas tarif harian
             biaya = 15000;
-        // Menutup blok batas maksimal agar biaya normal di bawah batas tetap dipertahankan
         }
         
         // Mengembalikan hasil perhitungan ke pemanggil agar nilai biaya bisa diproses atau dicetak di main
         return biaya;
-    // Menutup method hitungBiaya setelah seluruh aturan tarif selesai dievaluasi
     }
 
     // Method main menjadi titik masuk eksekusi program saat dijalankan oleh JVM
@@ -39,12 +37,9 @@ public class Soal3 {
             totalPendapatan += biayaMotor;
             // Mencetak rincian per motor menggunakan (i + 1) agar nomor urut motor dimulai dari 1 bukan 0
             System.out.println("Motor " + (i + 1) + " (" + daftarJam[i] + " jam) : Rp" + biayaMotor);
-        // Menutup perulangan setelah seluruh motor dalam daftar selesai diproses
         }
 
         // Mencetak total pendapatan di akhir agar ringkasan pemasukan dari ketiga motor terlihat jelas
         System.out.println("Total pendapatan : Rp" + totalPendapatan);
-    // Menutup method main setelah seluruh output ditampilkan
     }
-// Menutup kelas Soal3
 }

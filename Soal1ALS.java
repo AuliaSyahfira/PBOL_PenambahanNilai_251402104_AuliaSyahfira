@@ -1,8 +1,8 @@
 // Kelas Scanner diimpor agar program dapat menerima input jumlah pesanan dari pengguna lewat terminal
 import java.util.Scanner;
 
-// Kelas Soal1 menjadi wadah program utama sesuai nama file dan ketentuan soal
-public class Soal1 {
+// Kelas Soal1ALS menjadi wadah program utama sesuai nama file dan ketentuan soal
+public class Soal1ALS {
 
     // Method main menjadi titik masuk eksekusi program saat dijalankan oleh JVM
     public static void main(String[] args) {
